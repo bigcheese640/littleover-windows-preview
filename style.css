@@ -76,3 +76,4 @@ blockquote footer span{font:400 .78rem/1.5 "IBM Plex Mono",monospace;text-transf
   .services-wrap{grid-template-columns:1.4fr 1fr}
   .urgent{position:sticky;top:1.5rem}
 }
+.preview a{color:inherit;text-decoration:underline}
