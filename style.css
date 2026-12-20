@@ -15,7 +15,7 @@ section,.foot,.top{padding:clamp(2.5rem,6vw,5rem) var(--pad)}
 .brand{font-weight:900;letter-spacing:-.02em;line-height:1.05;text-decoration:none}
 .top-call{font:500 .9rem "IBM Plex Mono",monospace}
 .hero{display:grid;gap:2.5rem;align-items:center;max-width:1300px;margin:0 auto}
-.hero h1{font-size:clamp(2.2rem,8vw,5.4rem);margin-bottom:1.2rem;hyphens:auto;overflow-wrap:break-word}
+.hero h1{font-size:clamp(2.2rem,7vw,4.6rem);margin-bottom:1.2rem;overflow-wrap:break-word;text-wrap:balance}
 .hero>*{min-width:0}
 .lede{font-size:1.2rem;max-width:34rem}
 .btns{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
@@ -85,3 +85,4 @@ blockquote footer span{font:400 .78rem/1.5 "IBM Plex Mono",monospace;text-transf
 .gallery p{font:500 .8125rem/1.4 "IBM Plex Mono",monospace;margin:.5rem 0 0}
 .small-note{font-size:.875rem;margin:1.25rem 0 0}
 @media(min-width:60rem){.gallery{grid-template-columns:repeat(4,1fr);gap:1.5rem}}
+@media(max-width:759.98px){.proof li:last-child{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.2);padding-top:1rem}}
