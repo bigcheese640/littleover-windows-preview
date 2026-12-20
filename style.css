@@ -15,7 +15,8 @@ section,.foot,.top{padding:clamp(2.5rem,6vw,5rem) var(--pad)}
 .brand{font-weight:900;letter-spacing:-.02em;line-height:1.05;text-decoration:none}
 .top-call{font:500 .9rem "IBM Plex Mono",monospace}
 .hero{display:grid;gap:2.5rem;align-items:center;max-width:1300px;margin:0 auto}
-.hero h1{font-size:clamp(2.6rem,8vw,5.4rem);margin-bottom:1.2rem}
+.hero h1{font-size:clamp(2.2rem,8vw,5.4rem);margin-bottom:1.2rem;hyphens:auto;overflow-wrap:break-word}
+.hero>*{min-width:0}
 .lede{font-size:1.2rem;max-width:34rem}
 .btns{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
 .btn{display:inline-block;padding:.95rem 1.3rem;border:2px solid var(--ink);font-weight:700;text-decoration:none}
