@@ -77,3 +77,10 @@ blockquote footer span{font:400 .78rem/1.5 "IBM Plex Mono",monospace;text-transf
   .urgent{position:sticky;top:1.5rem}
 }
 .preview a{color:inherit;text-decoration:underline}
+
+.work{max-width:1300px;margin:0 auto}
+.gallery{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.gallery img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border:2px solid var(--ink)}
+.gallery p{font:500 .8125rem/1.4 "IBM Plex Mono",monospace;margin:.5rem 0 0}
+.small-note{font-size:.875rem;margin:1.25rem 0 0}
+@media(min-width:60rem){.gallery{grid-template-columns:repeat(4,1fr);gap:1.5rem}}
